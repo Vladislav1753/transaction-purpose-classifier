@@ -1,0 +1,1231 @@
+,purpose_text,transaction_type
+0,rental fee done,rent
+1,current month's rent payment,rent
+2,payment for housing use,rent
+3,apartment rental completed,rent
+4,apartment contribution,rent
+5,july studio rental done,rent
+6,august housing payment paid,rent
+7,monthly apartment rent payment completed,rent
+8,current month's rent payment,rent
+9,september apartment bill paid,rent
+10,quarterly rent completed,rent
+11,monthly rental payment paid,rent
+12,real estate rental payment,rent
+13,living expenses payment,rent
+14,apartment rental paid,rent
+15,real estate rental payment,rent
+16,apartment rental,rent
+17,quarterly rent done,rent
+18,july studio rental,rent
+19,apartment contribution paid,rent
+20,september apartment bill paid,rent
+21,home rent,rent
+22,real estate rental payment completed,rent
+23,monthly rental payment completed,rent
+24,monthly rental payment,rent
+25,real estate rental payment completed,rent
+26,september apartment bill paid,rent
+27,rental fee done,rent
+28,lease rental payment paid,rent
+29,real estate rental payment completed,rent
+30,quarterly rent completed,rent
+31,payment for housing use done,rent
+32,quarterly rent,rent
+33,living space payment,rent
+34,apartment rental done,rent
+35,apartment rental,rent
+36,september apartment bill,rent
+37,residence payment done,rent
+38,payment for housing use completed,rent
+39,monthly apartment rent payment,rent
+40,august housing payment,rent
+41,quarterly rent,rent
+42,living expenses payment paid,rent
+43,payment for rented apartment,rent
+44,september apartment bill,rent
+45,payment for rented housing,rent
+46,lease rental payment,rent
+47,apartment rental,rent
+48,july studio rental done,rent
+49,payment for rented apartment completed,rent
+50,apartment rental,rent
+51,living expenses payment,rent
+52,living space payment completed,rent
+53,monthly rental payment completed,rent
+54,september apartment bill,rent
+55,july studio rental,rent
+56,apartment rental completed,rent
+57,august housing payment,rent
+58,living expenses payment done,rent
+59,apartment contribution completed,rent
+60,apartment rental completed,rent
+61,quarterly rent,rent
+62,real estate rental payment,rent
+63,monthly rental payment,rent
+64,living expenses payment,rent
+65,quarterly rent,rent
+66,home rent completed,rent
+67,rental fee completed,rent
+68,payment for housing use completed,rent
+69,monthly rental payment completed,rent
+70,lease rental payment completed,rent
+71,august housing payment,rent
+72,residence payment,rent
+73,payment for rented housing completed,rent
+74,quarterly rent,rent
+75,home rent,rent
+76,quarterly rent paid,rent
+77,july studio rental done,rent
+78,quarterly rent,rent
+79,payment for housing use paid,rent
+80,september apartment bill paid,rent
+81,home rent completed,rent
+82,payment for rented apartment,rent
+83,apartment rental completed,rent
+84,real estate rental payment,rent
+85,apartment rental done,rent
+86,monthly rental payment,rent
+87,apartment rental,rent
+88,residence payment completed,rent
+89,apartment rental paid,rent
+90,payment for rented apartment,rent
+91,real estate rental payment,rent
+92,july studio rental,rent
+93,apartment contribution,rent
+94,apartment rental,rent
+95,september apartment bill,rent
+96,apartment contribution done,rent
+97,payment for rented housing paid,rent
+98,rental fee,rent
+99,quarterly rent,rent
+100,apartment rental,rent
+101,august housing payment completed,rent
+102,current month's rent payment paid,rent
+103,home rent,rent
+104,lease rental payment,rent
+105,august housing payment done,rent
+106,payment for rented housing,rent
+107,dinner groceries paid,groceries
+108,provision purchase,groceries
+109,kitchen shopping completed,groceries
+110,household groceries completed,groceries
+111,groceries paid,groceries
+112,food products,groceries
+113,food products completed,groceries
+114,fresh produce paid,groceries
+115,household groceries completed,groceries
+116,vegetables and fruits paid,groceries
+117,household groceries completed,groceries
+118,meat and fish,groceries
+119,fresh produce done,groceries
+120,vegetables and fruits,groceries
+121,food and drinks paid,groceries
+122,provision purchase,groceries
+123,grocery,groceries
+124,food payment,groceries
+125,household groceries,groceries
+126,vegetables and fruits,groceries
+127,grocery receipt done,groceries
+128,dinner groceries,groceries
+129,fresh produce completed,groceries
+130,vegetables and fruits,groceries
+131,vegetables and fruits,groceries
+132,provision purchase,groceries
+133,food payment done,groceries
+134,weekly food shop paid,groceries
+135,daily groceries,groceries
+136,grocery store paid,groceries
+137,dinner groceries done,groceries
+138,grocery receipt done,groceries
+139,food and drinks done,groceries
+140,food products paid,groceries
+141,kitchen shopping paid,groceries
+142,supermarket grocery purchase completed,groceries
+143,supermarket grocery purchase,groceries
+144,food payment paid,groceries
+145,provision purchase,groceries
+146,household groceries completed,groceries
+147,kitchen shopping,groceries
+148,vegetables and fruits done,groceries
+149,grocery store,groceries
+150,groceries completed,groceries
+151,provision purchase,groceries
+152,weekly food shop,groceries
+153,auchan groceries completed,groceries
+154,kitchen shopping done,groceries
+155,daily groceries,groceries
+156,groceries paid,groceries
+157,dinner groceries done,groceries
+158,food products completed,groceries
+159,home shopping paid,groceries
+160,grocery receipt completed,groceries
+161,kitchen shopping completed,groceries
+162,food products completed,groceries
+163,dinner groceries paid,groceries
+164,weekly food shop paid,groceries
+165,dairy products completed,groceries
+166,kitchen shopping,groceries
+167,food payment,groceries
+168,groceries done,groceries
+169,household groceries,groceries
+170,food products,groceries
+171,food payment paid,groceries
+172,home shopping,groceries
+173,supermarket grocery purchase completed,groceries
+174,food payment done,groceries
+175,auchan groceries paid,groceries
+176,grocery,groceries
+177,grocery store,groceries
+178,provision purchase paid,groceries
+179,home shopping paid,groceries
+180,provision purchase,groceries
+181,dairy products completed,groceries
+182,fresh produce completed,groceries
+183,auchan groceries,groceries
+184,vegetables and fruits,groceries
+185,grocery store,groceries
+186,home shopping,groceries
+187,vegetables and fruits completed,groceries
+188,dinner groceries,groceries
+189,food products,groceries
+190,food products,groceries
+191,dinner groceries paid,groceries
+192,food and drinks,groceries
+193,auchan groceries,groceries
+194,household groceries,groceries
+195,supermarket grocery purchase done,groceries
+196,meat and fish completed,groceries
+197,food and drinks completed,groceries
+198,vegetables and fruits,groceries
+199,groceries paid,groceries
+200,food payment,groceries
+201,weekly food shop,groceries
+202,food products,groceries
+203,grocery receipt,groceries
+204,utility payments done,utilities
+205,provider service payment paid,utilities
+206,light bill completed,utilities
+207,light bill done,utilities
+208,june utility bill payment,utilities
+209,housing maintenance contribution,utilities
+210,june utility bill payment paid,utilities
+211,phone payment,utilities
+212,electricity bill,utilities
+213,utility payments,utilities
+214,water bill,utilities
+215,utility payments paid,utilities
+216,home maintenance fee completed,utilities
+217,home internet payment,utilities
+218,july utilities paid,utilities
+219,june utility bill payment,utilities
+220,heating contribution completed,utilities
+221,housing maintenance contribution done,utilities
+222,water bill,utilities
+223,internet bill paid,utilities
+224,landline phone payment,utilities
+225,phone payment completed,utilities
+226,july utilities,utilities
+227,landline phone payment,utilities
+228,internet bill paid,utilities
+229,home internet payment,utilities
+230,water bill done,utilities
+231,sewerage bill completed,utilities
+232,water bill,utilities
+233,electricity and water done,utilities
+234,home maintenance fee,utilities
+235,june utility bill payment,utilities
+236,electricity bill,utilities
+237,phone payment done,utilities
+238,utility services,utilities
+239,phone payment,utilities
+240,june utility bill payment,utilities
+241,home internet payment paid,utilities
+242,june utility bill payment,utilities
+243,electricity and water,utilities
+244,utility payments,utilities
+245,electricity bill,utilities
+246,electricity and water paid,utilities
+247,light bill,utilities
+248,water bill paid,utilities
+249,electricity bill done,utilities
+250,gas payment completed,utilities
+251,water bill done,utilities
+252,utility expenses completed,utilities
+253,gas payment paid,utilities
+254,provider service payment,utilities
+255,june utility bill payment,utilities
+256,provider service payment,utilities
+257,housing maintenance contribution completed,utilities
+258,utility services completed,utilities
+259,gas payment,utilities
+260,provider service payment,utilities
+261,utility expenses,utilities
+262,june utility bill payment,utilities
+263,july utilities paid,utilities
+264,gas payment,utilities
+265,heating contribution,utilities
+266,utility payments completed,utilities
+267,june utility bill payment done,utilities
+268,landline phone payment completed,utilities
+269,july utilities,utilities
+270,utility payments completed,utilities
+271,june utility bill payment,utilities
+272,light bill completed,utilities
+273,june utility bill payment,utilities
+274,june utility bill payment,utilities
+275,internet bill,utilities
+276,heating contribution,utilities
+277,july utilities done,utilities
+278,heating contribution,utilities
+279,water bill,utilities
+280,june utility bill payment,utilities
+281,sewerage bill,utilities
+282,water bill completed,utilities
+283,electricity and water,utilities
+284,landline phone payment completed,utilities
+285,water bill paid,utilities
+286,utility services completed,utilities
+287,housing maintenance contribution,utilities
+288,june utility bill payment,utilities
+289,electricity bill,utilities
+290,light bill paid,utilities
+291,water bill done,utilities
+292,sewerage bill paid,utilities
+293,home maintenance fee,utilities
+294,utility services completed,utilities
+295,gas payment done,utilities
+296,home maintenance fee,utilities
+297,sewerage bill,utilities
+298,phone payment,utilities
+299,utility expenses completed,utilities
+300,utility payments,utilities
+301,utility services completed,utilities
+302,july utilities,utilities
+303,heating contribution paid,utilities
+304,gas payment,utilities
+305,utility services done,utilities
+306,heating contribution done,utilities
+307,sewerage bill done,utilities
+308,water bill completed,utilities
+309,sewerage bill,utilities
+310,utility payments,utilities
+311,electricity bill completed,utilities
+312,license auto-renewal,subscription
+313,monthly vpn payment done,subscription
+314,music streaming service payment,subscription
+315,online cinema subscription,subscription
+316,icloud storage payment,subscription
+317,annual subscription done,subscription
+318,online course subscription,subscription
+319,food delivery service subscription paid,subscription
+320,paid app subscription completed,subscription
+321,food delivery service subscription,subscription
+322,bolt.plus subscription done,subscription
+323,transport pass,subscription
+324,annual subscription done,subscription
+325,paid app subscription,subscription
+326,music streaming service payment paid,subscription
+327,monthly subscription fee done,subscription
+328,educational platform subscription,subscription
+329,software subscription,subscription
+330,cloud storage payment,subscription
+331,paid app subscription paid,subscription
+332,news service subscription,subscription
+333,software subscription paid,subscription
+334,online course subscription,subscription
+335,icloud storage payment paid,subscription
+336,icloud storage payment,subscription
+337,paid app subscription done,subscription
+338,educational platform subscription,subscription
+339,news service subscription,subscription
+340,cloud storage payment done,subscription
+341,educational platform subscription,subscription
+342,icloud storage payment,subscription
+343,music streaming service payment,subscription
+344,monthly vpn payment paid,subscription
+345,online course subscription completed,subscription
+346,magazine subscription,subscription
+347,online course subscription,subscription
+348,cloud storage payment,subscription
+349,paid app subscription,subscription
+350,magazine subscription paid,subscription
+351,news service subscription,subscription
+352,icloud storage payment,subscription
+353,monthly subscription fee,subscription
+354,monthly spotify premium payment,subscription
+355,transport pass,subscription
+356,icloud storage payment completed,subscription
+357,monthly vpn payment,subscription
+358,online course subscription paid,subscription
+359,online course subscription done,subscription
+360,icloud storage payment completed,subscription
+361,gym membership,subscription
+362,educational platform subscription,subscription
+363,license auto-renewal paid,subscription
+364,software subscription done,subscription
+365,music streaming service payment,subscription
+366,paid app subscription,subscription
+367,paid app subscription,subscription
+368,cloud storage payment,subscription
+369,magazine subscription completed,subscription
+370,netflix subscription paid,subscription
+371,paid app subscription done,subscription
+372,netflix subscription paid,subscription
+373,icloud storage payment,subscription
+374,software subscription done,subscription
+375,netflix subscription,subscription
+376,news service subscription,subscription
+377,online cinema subscription,subscription
+378,magazine subscription,subscription
+379,software subscription completed,subscription
+380,software subscription,subscription
+381,monthly spotify premium payment,subscription
+382,food delivery service subscription completed,subscription
+383,cloud storage payment,subscription
+384,bolt.plus subscription,subscription
+385,icloud storage payment completed,subscription
+386,music streaming service payment completed,subscription
+387,annual subscription completed,subscription
+388,cloud storage payment,subscription
+389,paid app subscription done,subscription
+390,gym membership completed,subscription
+391,online course subscription paid,subscription
+392,cloud storage payment completed,subscription
+393,icloud storage payment done,subscription
+394,magazine subscription,subscription
+395,paid app subscription completed,subscription
+396,cloud storage payment done,subscription
+397,transport pass,subscription
+398,online cinema subscription,subscription
+399,online course subscription,subscription
+400,monthly vpn payment,subscription
+401,food delivery service subscription paid,subscription
+402,icloud storage payment completed,subscription
+403,cloud storage payment,subscription
+404,netflix subscription,subscription
+405,netflix subscription,subscription
+406,monthly spotify premium payment done,subscription
+407,monthly spotify premium payment done,subscription
+408,bolt.plus subscription,subscription
+409,bolt.plus subscription done,subscription
+410,monthly subscription fee paid,subscription
+411,air ticket purchase,transportation
+412,car refueling paid,transportation
+413,public transport fare paid,transportation
+414,travel fare payment,transportation
+415,transportation expenses completed,transportation
+416,parking payment paid,transportation
+417,carsharing payment done,transportation
+418,monthly pass,transportation
+419,car rental,transportation
+420,public transport fare,transportation
+421,toll road payment,transportation
+422,scooter rental,transportation
+423,public transport fare,transportation
+424,car refueling,transportation
+425,minibus fare,transportation
+426,tram ticket paid,transportation
+427,parking payment,transportation
+428,electric train ticket purchase paid,transportation
+429,minibus fare completed,transportation
+430,parking done,transportation
+431,monthly pass,transportation
+432,train ticket completed,transportation
+433,tram ticket done,transportation
+434,monthly pass,transportation
+435,car rental completed,transportation
+436,tram ticket,transportation
+437,monthly pass,transportation
+438,scooter rental,transportation
+439,toll road payment completed,transportation
+440,air ticket purchase,transportation
+441,taxi ride from airport,transportation
+442,train ticket,transportation
+443,metro fare payment,transportation
+444,tram ticket done,transportation
+445,toll road payment paid,transportation
+446,monthly pass,transportation
+447,carsharing payment completed,transportation
+448,car rental,transportation
+449,taxi ride completed,transportation
+450,carsharing payment paid,transportation
+451,public transport fare,transportation
+452,parking payment paid,transportation
+453,transportation expenses paid,transportation
+454,taxi ride from airport,transportation
+455,metro fare payment paid,transportation
+456,electric train ticket purchase paid,transportation
+457,monthly pass,transportation
+458,monthly pass completed,transportation
+459,train ticket,transportation
+460,toll road payment completed,transportation
+461,parking payment,transportation
+462,air ticket purchase paid,transportation
+463,parking payment,transportation
+464,minibus fare done,transportation
+465,monthly pass,transportation
+466,transportation expenses paid,transportation
+467,car refueling,transportation
+468,air ticket purchase paid,transportation
+469,taxi ride from airport paid,transportation
+470,car rental,transportation
+471,electric train ticket purchase,transportation
+472,toll road payment,transportation
+473,travel fare payment,transportation
+474,minibus fare,transportation
+475,taxi ride from airport,transportation
+476,toll road payment,transportation
+477,travel fare payment,transportation
+478,car rental,transportation
+479,tram ticket,transportation
+480,minibus fare,transportation
+481,scooter rental,transportation
+482,train ticket,transportation
+483,taxi ride from airport,transportation
+484,public transport fare,transportation
+485,public transport fare completed,transportation
+486,taxi ride from airport completed,transportation
+487,public transport fare paid,transportation
+488,taxi ride from airport paid,transportation
+489,electric train ticket purchase,transportation
+490,monthly pass done,transportation
+491,carsharing payment,transportation
+492,monthly pass,transportation
+493,monthly pass,transportation
+494,minibus fare completed,transportation
+495,carsharing payment done,transportation
+496,toll road payment,transportation
+497,car refueling paid,transportation
+498,scooter rental,transportation
+499,taxi ride,transportation
+500,travel fare payment paid,transportation
+501,parking payment completed,transportation
+502,monthly pass,transportation
+503,monthly pass,transportation
+504,monthly pass,transportation
+505,taxi ride from airport paid,transportation
+506,carsharing payment,transportation
+507,electric train ticket purchase,transportation
+508,taxi ride from airport paid,transportation
+509,electric train ticket purchase,transportation
+510,car rental,transportation
+511,car rental,transportation
+512,scooter rental completed,transportation
+513,taxi ride from airport completed,transportation
+514,metro fare payment paid,transportation
+515,theater visit,entertainment
+516,cinema tickets,entertainment
+517,bowling trip,entertainment
+518,escape room,entertainment
+519,board game purchase completed,entertainment
+520,leisure with friends,entertainment
+521,board game purchase,entertainment
+522,exhibition ticket,entertainment
+523,board game purchase,entertainment
+524,gaming platform subscription payment,entertainment
+525,exhibition ticket,entertainment
+526,museum visit,entertainment
+527,bowling trip,entertainment
+528,escape room,entertainment
+529,book purchase paid,entertainment
+530,leisure with friends,entertainment
+531,gaming platform subscription payment completed,entertainment
+532,leisure with friends,entertainment
+533,gaming platform subscription payment,entertainment
+534,leisure with friends,entertainment
+535,theater visit,entertainment
+536,board game purchase completed,entertainment
+537,exhibition ticket,entertainment
+538,streaming service payment,entertainment
+539,circus tickets,entertainment
+540,streaming service payment,entertainment
+541,board game purchase done,entertainment
+542,leisure with friends done,entertainment
+543,museum visit,entertainment
+544,gaming platform subscription payment,entertainment
+545,streaming service payment done,entertainment
+546,entertainment center,entertainment
+547,cinema tickets,entertainment
+548,board game purchase done,entertainment
+549,amusement park paid,entertainment
+550,evening entertainment done,entertainment
+551,cinema tickets done,entertainment
+552,football match ticket completed,entertainment
+553,book purchase completed,entertainment
+554,leisure with friends completed,entertainment
+555,online game payment completed,entertainment
+556,streaming service payment paid,entertainment
+557,entertainment center done,entertainment
+558,favorite band concert,entertainment
+559,board game purchase paid,entertainment
+560,board game purchase,entertainment
+561,cinema tickets done,entertainment
+562,gallery visit,entertainment
+563,evening entertainment,entertainment
+564,favorite band concert paid,entertainment
+565,leisure with friends,entertainment
+566,cinema tickets completed,entertainment
+567,museum visit,entertainment
+568,football match ticket,entertainment
+569,board game purchase done,entertainment
+570,museum visit,entertainment
+571,circus tickets done,entertainment
+572,escape room,entertainment
+573,streaming service payment completed,entertainment
+574,gaming platform subscription payment paid,entertainment
+575,escape room paid,entertainment
+576,football match ticket,entertainment
+577,streaming service payment,entertainment
+578,leisure with friends,entertainment
+579,museum visit completed,entertainment
+580,bowling trip done,entertainment
+581,online game payment,entertainment
+582,gallery visit paid,entertainment
+583,online game payment completed,entertainment
+584,theater visit,entertainment
+585,circus tickets paid,entertainment
+586,exhibition ticket done,entertainment
+587,board game purchase,entertainment
+588,evening entertainment,entertainment
+589,gallery visit paid,entertainment
+590,museum visit completed,entertainment
+591,evening entertainment paid,entertainment
+592,streaming service payment completed,entertainment
+593,entertainment center,entertainment
+594,exhibition ticket paid,entertainment
+595,streaming service payment completed,entertainment
+596,museum visit paid,entertainment
+597,football match ticket done,entertainment
+598,evening entertainment,entertainment
+599,circus tickets paid,entertainment
+600,entertainment center,entertainment
+601,bowling trip,entertainment
+602,museum visit,entertainment
+603,favorite band concert paid,entertainment
+604,gaming platform subscription payment completed,entertainment
+605,online game payment paid,entertainment
+606,book purchase,entertainment
+607,board game purchase paid,entertainment
+608,evening entertainment,entertainment
+609,gaming platform subscription payment paid,entertainment
+610,cinema tickets,entertainment
+611,bowling trip paid,entertainment
+612,theater visit,entertainment
+613,circus tickets paid,entertainment
+614,exhibition ticket,entertainment
+615,evening entertainment completed,entertainment
+616,board game purchase,entertainment
+617,show tickets,entertainment
+618,gaming platform subscription payment,entertainment
+619,entertainment center,entertainment
+620,exhibition ticket paid,entertainment
+621,book purchase done,entertainment
+622,entertainment center completed,entertainment
+623,exhibition ticket,entertainment
+624,lunch with colleagues,dinner
+625,sweets from a pastry shop,dinner
+626,cafe lunch done,dinner
+627,pizza purchase,dinner
+628,sushi delivery paid,dinner
+629,business lunch completed,dinner
+630,fast food trip paid,dinner
+631,takeout food completed,dinner
+632,restaurant dinner,dinner
+633,coffee break completed,dinner
+634,snack done,dinner
+635,cafe lunch done,dinner
+636,sweets from a pastry shop,dinner
+637,cafe lunch,dinner
+638,coffee to go done,dinner
+639,lunch with colleagues,dinner
+640,snack,dinner
+641,japanese restaurant dinner,dinner
+642,bar bill completed,dinner
+643,sushi delivery,dinner
+644,pizza purchase paid,dinner
+645,burger purchase,dinner
+646,burger purchase,dinner
+647,sweets from a pastry shop done,dinner
+648,fast food trip paid,dinner
+649,japanese restaurant dinner paid,dinner
+650,business lunch,dinner
+651,food delivery done,dinner
+652,burger purchase done,dinner
+653,tea party paid,dinner
+654,sweets from a pastry shop completed,dinner
+655,japanese restaurant dinner done,dinner
+656,sushi delivery,dinner
+657,takeout food,dinner
+658,food delivery completed,dinner
+659,food delivery,dinner
+660,burger purchase,dinner
+661,sweets from a pastry shop,dinner
+662,bar bill,dinner
+663,sushi delivery,dinner
+664,burger purchase,dinner
+665,business lunch done,dinner
+666,street food,dinner
+667,food delivery done,dinner
+668,sushi delivery,dinner
+669,japanese restaurant dinner done,dinner
+670,food order via app done,dinner
+671,street food,dinner
+672,burger purchase completed,dinner
+673,bar bill,dinner
+674,takeout food done,dinner
+675,street food,dinner
+676,sushi delivery done,dinner
+677,restaurant dinner,dinner
+678,pizza purchase,dinner
+679,burger purchase,dinner
+680,snack,dinner
+681,coffee break paid,dinner
+682,burger purchase paid,dinner
+683,food delivery,dinner
+684,bakery breakfast completed,dinner
+685,tea party,dinner
+686,burger purchase,dinner
+687,cafe lunch completed,dinner
+688,food order via app,dinner
+689,bar bill done,dinner
+690,restaurant dinner,dinner
+691,bakery breakfast completed,dinner
+692,street food paid,dinner
+693,burger purchase,dinner
+694,sweets from a pastry shop,dinner
+695,business lunch completed,dinner
+696,tea party done,dinner
+697,burger purchase,dinner
+698,cafe lunch done,dinner
+699,sweets from a pastry shop completed,dinner
+700,coffee break,dinner
+701,tea party completed,dinner
+702,cafe lunch,dinner
+703,restaurant dinner paid,dinner
+704,japanese restaurant dinner,dinner
+705,bakery breakfast done,dinner
+706,ice cream paid,dinner
+707,snack paid,dinner
+708,food order via app,dinner
+709,bar bill done,dinner
+710,japanese restaurant dinner completed,dinner
+711,food order via app,dinner
+712,bar bill,dinner
+713,coffee to go,dinner
+714,snack done,dinner
+715,snack paid,dinner
+716,snack completed,dinner
+717,sweets from a pastry shop paid,dinner
+718,japanese restaurant dinner,dinner
+719,food delivery,dinner
+720,ice cream,dinner
+721,japanese restaurant dinner,dinner
+722,bakery breakfast,dinner
+723,pizza purchase paid,dinner
+724,japanese restaurant dinner done,dinner
+725,coffee to go,dinner
+726,pizza purchase,dinner
+727,bakery breakfast completed,dinner
+728,bakery breakfast paid,dinner
+729,food order via app paid,dinner
+730,main income,salary
+731,salary paid,salary
+732,company salary paid,salary
+733,employer funds receipt,salary
+734,main income done,salary
+735,salary transfer,salary
+736,payment for work performed paid,salary
+737,june salary,salary
+738,main income done,salary
+739,income from work,salary
+740,remuneration for work completed,salary
+741,july payment completed,salary
+742,company salary completed,salary
+743,salary,salary
+744,june salary done,salary
+745,wage payment,salary
+746,advance payment completed,salary
+747,wage payment completed,salary
+748,payments under labor contract done,salary
+749,salary accrual paid,salary
+750,advance payment done,salary
+751,company salary,salary
+752,july payment paid,salary
+753,employer funds receipt paid,salary
+754,company salary,salary
+755,monthly salary accrual completed,salary
+756,salary paid,salary
+757,salary receipt,salary
+758,july payment done,salary
+759,monthly salary accrual,salary
+760,income for month paid,salary
+761,salary transfer done,salary
+762,company salary,salary
+763,payment for work performed,salary
+764,salary transfer completed,salary
+765,salary receipt,salary
+766,payment for work performed,salary
+767,main income,salary
+768,july payment,salary
+769,advance payment,salary
+770,salary accrual,salary
+771,salary receipt paid,salary
+772,income from work done,salary
+773,july payment paid,salary
+774,salary accrual done,salary
+775,salary,salary
+776,salary receipt,salary
+777,salary transfer completed,salary
+778,employer funds receipt paid,salary
+779,wage payment,salary
+780,salary receipt,salary
+781,payments under labor contract done,salary
+782,labor payment,salary
+783,monthly salary accrual completed,salary
+784,income for month,salary
+785,salary done,salary
+786,income for month,salary
+787,company salary paid,salary
+788,salary,salary
+789,june salary,salary
+790,salary,salary
+791,earnings completed,salary
+792,salary transfer paid,salary
+793,earnings,salary
+794,monthly salary accrual done,salary
+795,income from work done,salary
+796,salary completed,salary
+797,employer funds receipt,salary
+798,wage payment paid,salary
+799,july payment paid,salary
+800,salary done,salary
+801,wage payment done,salary
+802,salary paid,salary
+803,employer funds receipt completed,salary
+804,earnings paid,salary
+805,company salary,salary
+806,salary transfer,salary
+807,wage payment done,salary
+808,salary transfer,salary
+809,payments under labor contract paid,salary
+810,salary completed,salary
+811,salary transfer paid,salary
+812,income for month paid,salary
+813,company salary completed,salary
+814,salary transfer,salary
+815,remuneration for work paid,salary
+816,payments under labor contract completed,salary
+817,employer funds receipt,salary
+818,salary transfer,salary
+819,income for month,salary
+820,june salary,salary
+821,company salary,salary
+822,wage payment,salary
+823,june salary,salary
+824,earnings,salary
+825,labor payment done,salary
+826,pharmacy medicine purchase paid,healthcare
+827,medical services,healthcare
+828,dental treatment,healthcare
+829,diagnostics,healthcare
+830,dental treatment,healthcare
+831,hospital payment completed,healthcare
+832,medical supplies purchase done,healthcare
+833,medical supplies purchase done,healthcare
+834,pediatrician consultation,healthcare
+835,pharmacy bill completed,healthcare
+836,polyclinic visit done,healthcare
+837,therapist visit,healthcare
+838,hospital payment done,healthcare
+839,medications completed,healthcare
+840,vaccination,healthcare
+841,therapist visit done,healthcare
+842,dentist visit done,healthcare
+843,dental treatment,healthcare
+844,dentist visit paid,healthcare
+845,polyclinic visit completed,healthcare
+846,procedure payment paid,healthcare
+847,medical examination,healthcare
+848,doctor's appointment done,healthcare
+849,massage therapist service payment,healthcare
+850,vitamin purchase,healthcare
+851,pediatrician consultation,healthcare
+852,polyclinic visit completed,healthcare
+853,polyclinic visit paid,healthcare
+854,doctor's appointment,healthcare
+855,medications paid,healthcare
+856,pharmacy medicine purchase completed,healthcare
+857,massage therapist service payment,healthcare
+858,medication,healthcare
+859,massage therapist service payment done,healthcare
+860,dental treatment done,healthcare
+861,medical examination done,healthcare
+862,dentist visit,healthcare
+863,vitamin purchase done,healthcare
+864,procedure payment,healthcare
+865,polyclinic visit paid,healthcare
+866,massage therapist service payment paid,healthcare
+867,pharmacy bill,healthcare
+868,medications done,healthcare
+869,vitamin purchase,healthcare
+870,pharmacy medicine purchase,healthcare
+871,vitamin purchase,healthcare
+872,medical examination,healthcare
+873,vaccination paid,healthcare
+874,dentist visit completed,healthcare
+875,vaccination,healthcare
+876,dental treatment completed,healthcare
+877,ultrasound payment paid,healthcare
+878,procedure payment completed,healthcare
+879,lab test payment,healthcare
+880,ultrasound payment completed,healthcare
+881,therapist visit,healthcare
+882,ultrasound payment paid,healthcare
+883,diagnostics completed,healthcare
+884,medical supplies purchase done,healthcare
+885,pharmacy bill paid,healthcare
+886,vitamin purchase paid,healthcare
+887,procedure payment done,healthcare
+888,vaccination done,healthcare
+889,medical examination,healthcare
+890,diagnostics completed,healthcare
+891,pharmacy bill,healthcare
+892,dental treatment paid,healthcare
+893,diagnostics,healthcare
+894,vitamin purchase,healthcare
+895,dental treatment,healthcare
+896,polyclinic visit completed,healthcare
+897,pharmacy medicine purchase,healthcare
+898,pharmacy medicine purchase paid,healthcare
+899,medical services done,healthcare
+900,therapist visit,healthcare
+901,lab test payment completed,healthcare
+902,hospital payment done,healthcare
+903,dentist visit done,healthcare
+904,medical services,healthcare
+905,pharmacy bill paid,healthcare
+906,pediatrician consultation paid,healthcare
+907,pediatrician consultation,healthcare
+908,massage therapist service payment completed,healthcare
+909,medical examination,healthcare
+910,medical supplies purchase,healthcare
+911,lab test payment,healthcare
+912,pharmacy medicine purchase,healthcare
+913,therapist visit,healthcare
+914,therapist visit,healthcare
+915,pharmacy medicine purchase,healthcare
+916,polyclinic visit,healthcare
+917,medication,healthcare
+918,medical services,healthcare
+919,medications completed,healthcare
+920,diagnostics completed,healthcare
+921,pharmacy bill,healthcare
+922,club fee done,education
+923,textbook purchase,education
+924,kindergarten payment completed,education
+925,educational platform subscription,education
+926,music education done,education
+927,exam preparation,education
+928,driving lessons completed,education
+929,university tuition fee,education
+930,online course payment done,education
+931,additional classes,education
+932,master class payment,education
+933,school fee completed,education
+934,programming seminar,education
+935,educational literature purchase completed,education
+936,training payment done,education
+937,master class payment,education
+938,textbook purchase,education
+939,educational services completed,education
+940,educational services completed,education
+941,school supplies,education
+942,educational literature purchase,education
+943,educational services,education
+944,kindergarten payment,education
+945,textbook purchase completed,education
+946,school fee done,education
+947,kindergarten payment,education
+948,english course payment,education
+949,english course payment,education
+950,professional development courses completed,education
+951,textbook purchase paid,education
+952,school fee,education
+953,professional development courses paid,education
+954,club fee,education
+955,educational platform subscription,education
+956,online course payment done,education
+957,professional development courses done,education
+958,educational literature purchase completed,education
+959,exam preparation,education
+960,master class payment done,education
+961,training payment,education
+962,educational services done,education
+963,school supplies paid,education
+964,university tuition fee,education
+965,school fee,education
+966,programming seminar paid,education
+967,professional development courses completed,education
+968,university tuition fee,education
+969,master class payment,education
+970,training payment completed,education
+971,math tutor,education
+972,online course payment completed,education
+973,driving lessons,education
+974,music education,education
+975,online course payment,education
+976,university tuition fee,education
+977,music education done,education
+978,school supplies paid,education
+979,club fee,education
+980,online course payment,education
+981,university tuition fee paid,education
+982,additional classes,education
+983,university tuition fee paid,education
+984,club fee,education
+985,club fee,education
+986,additional classes paid,education
+987,university tuition fee paid,education
+988,master class payment,education
+989,educational services completed,education
+990,educational literature purchase,education
+991,driving lessons done,education
+992,english course payment paid,education
+993,music education paid,education
+994,educational literature purchase,education
+995,driving lessons,education
+996,professional development courses,education
+997,university tuition fee,education
+998,university tuition fee,education
+999,club fee completed,education
+1000,additional classes completed,education
+1001,driving lessons,education
+1002,school supplies,education
+1003,kindergarten payment completed,education
+1004,educational services completed,education
+1005,driving lessons completed,education
+1006,school supplies,education
+1007,master class payment,education
+1008,driving lessons,education
+1009,driving lessons,education
+1010,university tuition fee,education
+1011,university tuition fee,education
+1012,educational literature purchase completed,education
+1013,textbook purchase,education
+1014,additional classes,education
+1015,educational literature purchase paid,education
+1016,textbook purchase,education
+1017,club fee,education
+1018,professional development courses completed,education
+1019,educational platform subscription paid,education
+1020,tourist visa payment,travel
+1021,out-of-town trip done,travel
+1022,intercity bus tickets completed,travel
+1023,hotel booking done,travel
+1024,tourist visa payment,travel
+1025,mountain retreat paid,travel
+1026,intercity bus tickets paid,travel
+1027,tourist visa payment completed,travel
+1028,tourist visa payment completed,travel
+1029,overseas accommodation payment completed,travel
+1030,intercity bus tickets,travel
+1031,intercity bus tickets,travel
+1032,out-of-town trip completed,travel
+1033,weekend hotel payment,travel
+1034,bicycle rental on vacation,travel
+1035,car rental during travel,travel
+1036,travel insurance paid,travel
+1037,mountain retreat done,travel
+1038,cruise ticket,travel
+1039,souvenirs from trip,travel
+1040,travel insurance done,travel
+1041,europe trip,travel
+1042,car rental during travel,travel
+1043,out-of-town trip completed,travel
+1044,tourist visa payment done,travel
+1045,hotel booking completed,travel
+1046,souvenirs from trip,travel
+1047,flight ticket to paris,travel
+1048,yacht rental done,travel
+1049,travel insurance,travel
+1050,car rental during travel,travel
+1051,trip to the sea,travel
+1052,train ticket to kyiv,travel
+1053,overseas accommodation payment done,travel
+1054,train ticket to kyiv,travel
+1055,overseas accommodation payment paid,travel
+1056,flight ticket to paris completed,travel
+1057,hostel accommodation completed,travel
+1058,weekend hotel payment,travel
+1059,intercity bus tickets,travel
+1060,excursion,travel
+1061,excursion,travel
+1062,out-of-town trip,travel
+1063,trip to the sea done,travel
+1064,souvenirs from trip completed,travel
+1065,europe trip,travel
+1066,hotel booking done,travel
+1067,car rental during travel completed,travel
+1068,car rental during travel done,travel
+1069,car rental during travel done,travel
+1070,yacht rental,travel
+1071,overseas accommodation payment,travel
+1072,europe trip done,travel
+1073,weekend hotel payment,travel
+1074,souvenirs from trip done,travel
+1075,excursion,travel
+1076,hostel accommodation completed,travel
+1077,weekend hotel payment,travel
+1078,excursion completed,travel
+1079,travel insurance completed,travel
+1080,excursion done,travel
+1081,weekend hotel payment paid,travel
+1082,hostel accommodation,travel
+1083,souvenirs from trip,travel
+1084,weekend hotel payment,travel
+1085,intercity bus tickets,travel
+1086,hotel booking paid,travel
+1087,weekend hotel payment,travel
+1088,intercity bus tickets paid,travel
+1089,out-of-town trip,travel
+1090,hostel accommodation,travel
+1091,bicycle rental on vacation,travel
+1092,trip to the sea done,travel
+1093,intercity bus tickets,travel
+1094,mountain retreat done,travel
+1095,weekend hotel payment,travel
+1096,souvenirs from trip,travel
+1097,tourist visa payment completed,travel
+1098,bicycle rental on vacation done,travel
+1099,weekend hotel payment completed,travel
+1100,weekend hotel payment paid,travel
+1101,souvenirs from trip,travel
+1102,out-of-town trip,travel
+1103,train ticket to kyiv,travel
+1104,overseas accommodation payment,travel
+1105,overseas accommodation payment completed,travel
+1106,mountain retreat,travel
+1107,cruise ticket,travel
+1108,souvenirs from trip,travel
+1109,mountain retreat done,travel
+1110,flight ticket to paris,travel
+1111,europe trip,travel
+1112,hotel booking completed,travel
+1113,flight ticket to paris completed,travel
+1114,hostel accommodation paid,travel
+1115,hostel accommodation,travel
+1116,overseas accommodation payment paid,travel
+1117,cruise ticket,travel
+1118,trip to the sea done,travel
+1119,train ticket to kyiv,travel
+1120,flight to nyc,travel
+1121,hostel accommodation paid,travel
+1122,travel insurance paid,travel
+1123,travel insurance,travel
+1124,souvenirs from trip done,travel
+1125,hotel booking completed,travel
+1126,europe trip,travel
+1127,travel insurance completed,travel
+1128,trip to the sea done,travel
+1129,electronics,shopping
+1130,electronics,shopping
+1131,children's toys,shopping
+1132,decoration,shopping
+1133,household appliances,shopping
+1134,furniture completed,shopping
+1135,book done,shopping
+1136,book completed,shopping
+1137,footwear purchase completed,shopping
+1138,sports apparel completed,shopping
+1139,accessory,shopping
+1140,perfume paid,shopping
+1141,accessories completed,shopping
+1142,hobby items,shopping
+1143,new shoes paid,shopping
+1144,cosmetic,shopping
+1145,cosmetic,shopping
+1146,household appliances completed,shopping
+1147,stationery done,shopping
+1148,cosmetic,shopping
+1149,stationery paid,shopping
+1150,footwear purchase done,shopping
+1151,clothing purchase done,shopping
+1152,electronics,shopping
+1153,gift for friend completed,shopping
+1154,new smartphone done,shopping
+1155,gift for friend,shopping
+1156,sports apparel completed,shopping
+1157,gift for friend done,shopping
+1158,book completed,shopping
+1159,decorations completed,shopping
+1160,new shoes,shopping
+1161,new smartphone,shopping
+1162,gift for friend done,shopping
+1163,household appliances done,shopping
+1164,footwear purchase,shopping
+1165,garden tools done,shopping
+1166,gift for friend done,shopping
+1167,children's toys completed,shopping
+1168,gift for friend done,shopping
+1169,gift for friend paid,shopping
+1170,book completed,shopping
+1171,perfume,shopping
+1172,electronics done,shopping
+1173,hobby items,shopping
+1174,hobby items,shopping
+1175,sports apparel,shopping
+1176,household appliances,shopping
+1177,decoration,shopping
+1178,decoration,shopping
+1179,hobby items completed,shopping
+1180,gift for friend completed,shopping
+1181,electronics,shopping
+1182,jewelry done,shopping
+1183,gift for friend,shopping
+1184,stationery,shopping
+1185,decorations paid,shopping
+1186,garden tools,shopping
+1187,accessories done,shopping
+1188,new shoes,shopping
+1189,children's toys,shopping
+1190,garden tools,shopping
+1191,garden tools,shopping
+1192,furniture paid,shopping
+1193,household appliances paid,shopping
+1194,gadget purchase paid,shopping
+1195,children's toys completed,shopping
+1196,cosmetics done,shopping
+1197,children's toys done,shopping
+1198,gift for friend paid,shopping
+1199,jewelry paid,shopping
+1200,jewelry paid,shopping
+1201,furniture paid,shopping
+1202,jewelry,shopping
+1203,children's toys done,shopping
+1204,gift for friend,shopping
+1205,book,shopping
+1206,electronics completed,shopping
+1207,jewelry,shopping
+1208,garden tools paid,shopping
+1209,new shoes,shopping
+1210,furniture,shopping
+1211,cosmetics paid,shopping
+1212,jewelry,shopping
+1213,furniture completed,shopping
+1214,household appliances paid,shopping
+1215,new shoes,shopping
+1216,book done,shopping
+1217,hobby items paid,shopping
+1218,new smartphone done,shopping
+1219,gift for friend done,shopping
+1220,footwear purchase,shopping
+1221,cosmetics done,shopping
+1222,children's toys,shopping
+1223,book done,shopping
+1224,decorations paid,shopping
+1225,furniture,shopping
+1226,perfume completed,shopping
+1227,footwear purchase paid,shopping
+1228,perfume,shopping
+1229,furniture done,shopping
